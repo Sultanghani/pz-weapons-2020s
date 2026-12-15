@@ -1,0 +1,10 @@
+# Third-party / derived game assets: never commit
+*.x
+*.fbx
+*.png
+!screenshots/*.png
+*.pack
+# Python
+__pycache__/
+*.pyc
+.venv/
